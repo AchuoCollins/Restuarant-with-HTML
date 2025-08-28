@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krusty Krab </title>
+    <link rel="stylesheet" href="css/fontawesome-free-6.7.2-web/css/all.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-image: url("images/peakpx\ \(2\).jpg");
+            background-attachment: fixed;
+            background-size: 100% 100%;
+
+        }
+
+        input::placeholder {
+            margin-left: 10px;
+        }
+
+        h1 {
+            padding: 50px;
+            text-align: center;
+        }
+
+        /* .wrapper {
+            margin: 20px;
+            border-radius: 20px;
+            padding: 10px;
+
+        } */
+
+        .form-wrapper {
+            background-color: rgba(245, 245, 245, 0.646);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 30px;
+            margin: 50px 300px 100px 300px;
+            border-radius: 30px;
+            padding: 30px;
+            color: #A31621;
+            box-shadow: 5px 5px 20px gray;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #A31621;
+
+        }
+
+        input {
+            width: 400px;
+            height: 40px;
+            border: none;
+            border-radius: 20px;
+            font-size: 15px;
+            background-color: snow;
+            border-bottom: solid 1px gray;
+            box-shadow: 2px 2px 20px gray;
+        }
+
+        .bnt {
+            padding: 10px 100px;
+            border-radius: 20px;
+            border: none;
+            background-color: #A31621;
+            color: snow;
+            font-weight: bold;
+            transition: 0.5s;
+            cursor: pointer;
+        }
+
+        .bnt:hover {
+            color: #A31621;
+            background-color: snow;
+            border: solid 1px #A31621;
+            font-weight: bolder;
+        }
+
+        @media (max-width: 600px) {
+            input {
+                width: 300px;
+                height: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <a href="landing.html">
+                <H2>Zaki's Kichen</H2>
+            </a>
+        </div>
+        <div class="links">
+            <div>
+                <a href="Home.html">Home <p class="fas fa-home"></p></a>
+            </div>
+            <div>
+                <a href="index.html">Menu <p class="fas fa-hamburger"></p></a>
+            </div>
+            <div>
+                <a href="#" class="link-1">Order <p class="fas fa-cart-arrow-down"></p></a>
+            </div>
+
+        </div>
+
+    </nav>
+    <h1>ORDER</h1>
+    <div class="wrapper">
+        <div class="form-wrapper ">
+            <h2>Fill in The Information to Order</h2>
+            <div class="input-group">
+                <label for="">Name</label>
+                <input type="text" placeholder="Name" required>
+
+            </div>
+            <div class="input-group">
+                <label for="">Contact</label>
+                <input type="number" placeholder="### - ### - ###" required>
+
+            </div>
+            <div class="input-group">
+                <label for="">Location</label>
+                <input type="text" placeholder="exampl Buea" required>
+
+            </div>
+            <a href="success.html">
+                <button type="submit" class="bnt">
+                    Confirm
+                </button>
+            </a>
+
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

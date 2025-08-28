@@ -1,0 +1,49 @@
+body{
+    background-image: url("../images/peakpx\ \(10\).jpg");
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+h1{
+    font-size: 100px;
+    text-align: center;
+    margin: 0px;
+    color: white;
+}
+.circle{
+    font-size: 40px;
+    text-align: center;
+}
+.circle p{
+    text-align: center;
+    border: solid 5px rgb(255, 254, 254);
+    display: inline-block;
+    padding: 20px;
+    border-radius: 100px;
+    color: white;
+    font-weight: bolder;
+}
+.container{
+    text-align: center;
+    color: white;
+    font-size: 30px;
+    font-weight: bolder;
+}
+button{
+    padding: 15px 90px;
+    font-size: 25px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: #A31622 ;
+    cursor: pointer;
+    transition: 0.5s;
+}
+button:hover{
+    background-color: white;
+    color: #A31622;
+    border: solid 2px #A31622;
+}
+span{
+    color: #A31622;
+}

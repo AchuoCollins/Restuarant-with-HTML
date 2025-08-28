@@ -1,0 +1,264 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(31, 70%, 40%);
+    background-image: url("../images/peakpx\ \(1\).jpg");
+    background-attachment: fixed;
+    background-size: 100% 100%;
+
+}
+
+h1 {
+    margin: 0px;
+    margin-top: 20px;
+}
+
+p {
+    margin: 0px;
+
+}
+
+#menu {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+
+}
+
+.menu-itm {
+    box-shadow: 5px 5px 20px gray;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: hsl(31, 51%, 74%);
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 30%;
+}
+
+.img img {
+    border-radius: 10px;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+
+}
+
+h2 {
+    text-align: center;
+}
+
+.menu-btn {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: none;
+    background-color: #A31622;
+    color: snow;
+    font-weight: bold;
+    transition: 0.5s;
+    font-size: 15px;
+    padding: 10px 100px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    color: #A31622;
+    background-color: hsl(31, 51%, 74%);
+    border: solid 1px #A31622;
+    font-weight: bolder;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        /* clip-path: inset(100% 100% 0 0); */
+        transform: translateX(-1000px);
+    }
+
+    to {
+        opacity: 1;
+        /* clip-path: inset(0 0 0 0); */
+        transform: translateX(0px);
+    }
+}
+
+input::placeholder {
+    padding-left: 20px;
+    font-size: 20;
+}
+
+h1 {
+    padding: 50px;
+    text-align: center;
+    color: whitesmoke;
+    font-weight: bolder;
+    font-size: 50px;
+    border-radius: 5px;
+    background-position: top;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsla(31, 46%, 44%, 0.676);
+    margin: 0px;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.links a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px;
+    padding: 5px 20px 5px 20px;
+    border-radius: 10px;
+    color: whitesmoke;
+    transition: 0.5s;
+}
+
+.links .link-1 {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px;
+    padding: 5px 20px 5px 20px;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    color: #A31622;
+}
+
+.links a:hover {
+    background-color: whitesmoke;
+    color: #A31622;
+}
+
+.logo a {
+    color: #a31622;
+    padding: 5px;
+    text-decoration: none;
+}
+
+@media (max-width: 420px) {
+    .logo a {
+        font-size: 13px;
+    }
+
+    .links a {
+        font-size: 13px;
+        padding: 5px 10px 5px 10px;
+        margin: 5px;
+    }
+
+    .links .link-1 {
+        font-size: 13px;
+        padding: 5px 10px 5px 10px;
+        margin: 5px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    #menu {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 10px;
+    }
+
+    .img img {
+        border-radius: 10px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    /* /* .btn {
+    padding: 10px 20px; 
+} */
+    .menu-itm {
+        animation: appear linear;
+        animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+    }
+
+}
+
+@media (max-width: 600px) {
+     .logo a {
+        font-size: 15px;
+    }
+
+    .links a {
+        font-size: 15px;
+        padding: 5px 10px 5px 10px;
+        margin: 5px;
+    }
+
+    .links .link-1 {
+        font-size: 15px;
+        padding: 5px 10px 5px 10px;
+        margin: 5px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    #menu {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 10px;
+    }
+
+    .img img {
+        border-radius: 10px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    /* /* .btn {
+    padding: 10px 20px; 
+} */
+    .menu-itm {
+        animation: appear linear;
+        animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+    }
+
+    @keyframes appear {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+    }
+
+}
